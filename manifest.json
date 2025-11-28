@@ -1,0 +1,19 @@
+{
+    "name": "Queen Casino \u2013 Gioca Online in Italia | Casino Queen",
+    "short_name": "PowerPlay",
+    "start_url": ".",
+    "display": "standalone",
+    "description": "Queen Casino \u2013 Vivi il gioco online legale in Italia con premi reali | Casino Queen e Queen Vegas Casino ti aspettano per vincere oggi.",
+    "icons": [
+        {
+            "src": "images/fav.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/fav.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

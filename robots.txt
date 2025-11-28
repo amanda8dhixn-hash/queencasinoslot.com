@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://queencasinoslot.com/sitemap.xml
